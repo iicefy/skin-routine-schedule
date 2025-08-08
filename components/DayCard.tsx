@@ -43,8 +43,8 @@ const DayCard: React.FC<DayCardProps> = ({ dayData, products, isToday }) => {
         {/* AM Routine Section */}
         <div>
           <div className="flex items-center mb-3">
-            <Sun className="text-yellow-500 mr-2" />
-            <h4 className="font-bold text-lg text-gray-800">AM Routine</h4>
+            <Sun className="text-yellow-500 mr-4" />
+            <h4 className="font-bold text-lg text-gray-800 py-2">AM Routine</h4>
           </div>
           <div className="divide-y divide-gray-200">
             {dayData.am
@@ -58,8 +58,8 @@ const DayCard: React.FC<DayCardProps> = ({ dayData, products, isToday }) => {
         {/* PM Routine Section */}
         <div>
           <div className="flex items-center mb-3">
-            <Moon className="text-indigo-500 mr-2" />
-            <h4 className="font-bold text-lg text-gray-800">PM Routine</h4>
+            <Moon className="text-indigo-500 mr-4" />
+            <h4 className="font-bold text-lg text-gray-800 py-2">PM Routine</h4>
           </div>
           <div className="divide-y divide-gray-200">
             {dayData.pm

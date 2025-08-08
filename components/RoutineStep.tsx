@@ -38,7 +38,7 @@ const RoutineStep: React.FC<RoutineStepProps> = ({ product }) => {
   };
 
   return (
-    <div className="flex items-start space-x-3 py-2.5">
+    <div className="flex items-start space-x-4 py-2.5">
       <div className="mt-1">{getIcon(product.type)}</div>
       <div>
         <p className="font-semibold text-gray-800">{product.name}</p>
